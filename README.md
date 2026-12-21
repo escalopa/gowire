@@ -18,7 +18,7 @@ receives. No separate codegen step to forget.
 
 ## Development
 
-Requirements: Go 1.25 or newer, `make`.
+Requirements: Go 1.27.5 or newer (an older `go` command downloads it automatically), `make`.
 
 ```sh
 make          # tidy check, lint and tests (what CI runs)
